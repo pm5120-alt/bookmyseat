@@ -2,6 +2,10 @@
 
 Django movie-ticket application with screen-specific seat inventory, payment/refund handling, reviews, discovery, staff analytics, and asynchronous private ticket delivery.
 
+**Project type:** Full-stack Django project submission for the ElevanceSkills internship.  
+**Live app:** https://bookmyseat-demo-drmf.onrender.com/  
+**Source code:** https://github.com/pm5120-alt/bookmyseat
+
 ## Clean local setup
 
 Requirements: Python 3.12 or newer. The bundled Docker image uses Python 3.13. The checked environment for this submission used Python 3.12.14.
